@@ -1,0 +1,45 @@
+// Hero + Services for RED DOT site (Litmus-inspired)
+
+<section id="hero" className="bg-white min-h-screen flex items-center">
+  <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h1 className="text-5xl font-bold leading-tight">
+        We Push Brands Forward.
+      </h1>
+      <p className="mt-4 text-lg text-slate-600">
+        At RED DOT, we craft digital strategies, stunning websites & custom invites that resonate.
+      </p>
+      <div className="mt-8">
+        <a href="#contact" className="px-6 py-3 bg-red-600 text-white rounded-xl shadow hover:bg-red-700">
+          Start a Project
+        </a>
+      </div>
+    </div>
+    <div className="flex justify-center">
+      {/* Placeholder for 3D cartoon or animation */}
+      <div className="w-80 h-80 bg-gray-100 rounded-full flex items-center justify-center">
+        {/* Replace with <img> or <canvas> for 3D character */}
+        <span className="text-slate-400">3D Character Here</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" className="py-16 bg-slate-50">
+  <div className="max-w-6xl mx-auto px-6">
+    <h2 className="text-3xl font-bold text-center">What We Do</h2>
+    <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      {[
+        { title: 'Digital Marketing', desc: 'Campaigns & ads that work.' },
+        { title: 'Social Media Marketing', desc: 'Consistent content, real engagement.' },
+        { title: 'Wedding Invites', desc: 'Designed with elegance & emotion.' },
+        { title: 'Website Development', desc: 'Fast, responsive, brand-forward sites.' },
+      ].map((s) => (
+        <div key={s.title} className="bg-white p-8 rounded-2xl shadow hover:shadow-md transition">
+          <div className="text-red-600 font-semibold text-xl mb-2">{s.title}</div>
+          <p className="text-slate-600">{s.desc}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
